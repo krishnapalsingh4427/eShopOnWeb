@@ -3,13 +3,10 @@
   "isRoot": true,
   "tools": {
     "dotnet-ef": {
-      "version": "8.0.0",
+      "version": "8.0.0.6",
       "commands": [
         "dotnet-ef"
       ]
     }
   }
 }
-(
-  This is my Project
-)
